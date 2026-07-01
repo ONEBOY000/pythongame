@@ -1,7 +1,7 @@
 #เกมเดารหัสผ่าน Python
-print("ยินดีต้อนรับสู่เกมทายรหัสผ่าน")
-continue_game = input("คุณต้องการเล่นเกมหรือไม่? (ใช่/ไม่): ")
-if continue_game.lower() == "ใช่":
+print("ยินดีต้อนรับสู่เกมทายรหัสผ่าน") #Show title 
+continue_game = input("คุณต้องการเล่นเกมหรือไม่? (ใช่/ไม่): ") #สร้างตัวแปรเพื่อรับค่าจากผู้ใช้
+if continue_game.lower() == "ใช่": 
     password = "python123"
     attempts = 3
 
